@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias</title>
+    <link rel="stylesheet" href="../../assets/css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="../views/home.html">Home</a></li>
+                    <li><a href="../lista_categorias.php">Lista de Categorias</a></li>
+                    <li><a href="../lista_productos.php">Lista de Productos</a></li>
+                    <li><a href="./categorias.html">Registrar Nueva Categoria</a></li>
+                    <li><a href="./productos.html">Registrar Nuevo Producto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h2 class="subt">Alta de Categorías</h2>
+        <img id="imagen" src="../../assets/img/logo2.png" alt="logo">
+        <form id="formcat" name="formcat" enctype="multipart/form-data" method="POST" action="../categorias.php">
+            <div class="form-group">
+                <label for="nombrecat">Nombre de la Categoría</label>
+            <input type="text" id="nombrecat" name="nombrecat" class="form-control" required>
+            </div>
+            <input type="hidden" name="action" value="guardar">
+            <button type="reset" class="btn">Cancelar</button>
+            <button type="submit" class="btn">Guardar</button>
+        </form>
+        <div class="tag">María Paz Núñez</div>
+
+        <!-- jquery -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <!-- validaciones JS -->
+        <script src="../../assets/js/validaciones.js"></script>
+    </main>
+</body>
+
+</html>

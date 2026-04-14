@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: ghostwhite;
+    margin: 0;
+    padding: 0;
+}
+
+.subt {
+    text-align: center;
+    color: #03123b;
+    margin-top: 30px;
+    padding: 5px;
+}
+
+form {
+    background-color: #ffffff;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    resize: vertical;
+}
+
+.btn:hover {
+    background-color: royalblue;
+}
+.btn {
+    background-color: #03123b;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tag {
+    text-align: center;
+    margin-top: 50px;
+}
+
+a {
+    text-align: center;
+    margin-top: 50px;
+}
+p {
+    text-align: center;
+    color: #03123b;
+    margin-top: 0%;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+#imagen {
+    background-image:
+        linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
+        url("tu-imagen.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: fixed;
+    top: 65px;
+    right: 0;
+    width: 200px;   /* o el valor que necesites */
+    height: 20%;
+}
+
+
+/* estilos para la tabla*/
+table {
+    width: calc(100% - 50px);
+    margin: 15px;
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+table,
+th,
+td {
+    border: 1px solid #000;
+}
+
+/* Estilos para las celdas de la tabla */
+th,
+td {
+    padding: 2px;
+    /* Añadimos 2 píxeles de padding */
+    text-align: left;
+}
+
+/* Estilos para el encabezado de la tabla */
+th {
+    text-align: center;
+    background-color: #03123b;
+    color: #fff;
+}
+
+/* Estilos para las filas pares e impares de la tabla */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+td {
+    text-align: center;
+    width: auto;
+    /* Eliminamos la anchura fija */
+}
+
+td img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Estilos del navbar*/
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navbar {
+    font-size: 20px;
+    background-color: #03123b;
+    /* Color oscuro de fondo */
+    padding: 20px 0;
+    /* Espacio interior superior e inferior */
+    color: white;
+    /* Color del texto */
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    display: inline;
+    margin-right: 20px;
+}
+
+/* Cambiar el color del enlace al pasar el mouse por encima */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+    /* Cambiar al color azul al pasar el mouse */
+}
+
+/* Estilos para la tabla */
+.table-container {
+    margin: 20px;
+    border: 1px solid #ddd;
+}
